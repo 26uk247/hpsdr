@@ -219,7 +219,7 @@ func discoverReceive(
 					device.Device = DeviceHermes
 					device.Name = "Hermes"
 					device.SupportedReceivers = 5
-					device.ADCs = 1
+					device.ADCs = 2
 					receivers := int(buffer[0x13])
 					if device.SoftwareVersion == 25 && receivers > 0 {
 						// As of late 2023, Pavel Demin's Red Pitaya HPSDR software
