@@ -17,7 +17,7 @@ package protocol1
 import (
 	"errors"
 
-	"github.com/jancona/hpsdr"
+	"github.com/26uk247/hpsdr"
 )
 
 // Receiver is a receiver on a Protocol1Radio

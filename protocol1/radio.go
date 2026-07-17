@@ -22,7 +22,7 @@ import (
 	"net"
 	"sync"
 
-	"github.com/jancona/hpsdr"
+	"github.com/26uk247/hpsdr"
 )
 
 const (

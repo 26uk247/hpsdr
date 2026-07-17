@@ -1,3 +1,7 @@
+# Credit/Fork
+Forked by 26uk247 to add selectable 2 receive port capability for the TRX-DUO running Pavel Demin's red-pitaya-notes firmware.
+Credit to https://github.com/jancona for the original code
+
 # hpsdr - A Go library to support HPSDR radios including the Hermes-Lite 2
 
 ## Limitations
