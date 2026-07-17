@@ -221,15 +221,13 @@ func discoverReceive(
 					device.SupportedReceivers = 5
 					device.ADCs = 1
 					receivers := int(buffer[0x13])
-					if device.SoftwareVersion == 32 && receivers > 0 {
+					if device.SoftwareVersion == 25 && receivers > 0 {
 						// As of late 2023, Pavel Demin's Red Pitaya HPSDR software
 						// (https://pavel-demin.github.io/red-pitaya-notes/) reports itself as device
 						// type Hermes, version 25. It also reports the number of receivers in buffer[0x13].
-						// 26uk247 amending this to 32 to detect the latest 2026 image on a TRX-DUO
 						device.Device = DeviceRedPitaya
-						device.Name = "Red Pitaya or TRX-DUO"
+						device.Name = "Red Pitaya"
 						device.SupportedReceivers = receivers
-						device.ADCs = 2
 					}
 				case oldDeviceAngelia:
 					device.Device = DeviceAngelia
